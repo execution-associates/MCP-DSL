@@ -15,12 +15,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Orange-County-AI/MCP-DSL.git"
+    "url": "https://github.com/execution-associates/MCP-DSL.git"
   },
   "bugs": {
-    "url": "https://github.com/Orange-County-AI/MCP-DSL/issues"
+    "url": "https://github.com/execution-associates/MCP-DSL/issues"
   },
-  "homepage": "https://github.com/Orange-County-AI/MCP-DSL#readme",
+  "homepage": "https://github.com/execution-associates/MCP-DSL#readme",
   "author": "Orange County AI",
   "license": "MIT",
   "type": "module",
